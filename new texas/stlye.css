@@ -1,0 +1,64 @@
+:root { --blue: #0879df; --border: #cccccc; --navy: #08223f; }
+
+body { background: #f5f5f5; color: #222; }
+
+.site-nav { background: white; border-bottom: 1px solid #ddd; }
+.site-nav .container { min-height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { color: #222; font-size: 20px; font-weight: bold; text-decoration: none; white-space: nowrap; }
+.brand span, .nav-links .active, .nav-links a:hover, .cart-link,
+.navbar-brand, .navbar-brand span, .nav-link.active, .nav-link:hover,
+.hero-tag, .category-subtitle, .category-card span, .product-info small,
+.product-info h4, .service-card i, .grand-total, .text-primary { color: var(--blue); }
+.nav-links { display: flex; align-items: center; gap: 18px; }
+.nav-links a { color: #333; font-weight: 600; text-decoration: none; }
+.cart-link { border: 1px solid var(--blue); border-radius: 4px; padding: 7px 12px; }
+
+.hero-section { background: #e8f1f8; }
+.hero-title { font-size: 40px; }
+.hero-image, .category-card img, .product-card > img, .card-img-top { width: 100%; object-fit: cover; }
+.hero-image { max-height: 420px; border-radius: 8px; }
+
+.category-card, .product-card, .service-card, .contact-card, .contact-form,
+.checkout-card, .about-hours { background: white; border: 1px solid var(--border); border-radius: 5px; }
+.category-card { display: block; padding: 10px; text-align: center; color: #222; text-decoration: none; }
+.category-card img, .card-img-top { height: 220px; }
+.category-card img { height: 120px; }
+.product-card, .checkout-card { height: 100%; }
+.product-card { position: relative; overflow: hidden; }
+.product-info, .contact-card, .contact-form, .checkout-card, .about-hours { padding: 25px; }
+.discount-badge { position: absolute; top: 10px; left: 10px; background: var(--blue); color: white; padding: 5px 8px; }
+.service-card { height: 100%; padding: 25px 15px; text-align: center; }
+.service-card i, .contact-icon { display: block; color: var(--blue); font-size: 30px; margin-bottom: 10px; }
+
+.special-offer, .contact-header, .page-header { background: var(--blue); color: white; }
+.contact-header, .page-header { padding: 40px 15px; }
+.offer-content { max-width: 700px; margin: auto; color: white; text-align: center; }
+
+.category-slide { display: block; width: 180px; margin: 0 auto; padding: 10px; background: white; border: 1px solid var(--border); color: #222; text-decoration: none; text-align: center; }
+.category-slide img { width: 100%; height: 120px; object-fit: cover; }
+.category-slide span { display: block; margin-top: 8px; color: var(--blue); font-weight: bold; }
+.carousel-indicators [data-bs-target] { background-color: var(--blue); }
+.map-section iframe { width: 100%; height: 350px; border: 0; }
+
+.main-footer, footer { background: var(--navy); color: white; }
+.main-footer { padding: 50px 0 20px; }
+footer { margin-top: 60px; padding: 45px 0 20px; }
+.footer-logo span, .footer-description, .footer-payment, .footer-bottom p, .footer-links a { color: #d5dde5; }
+.footer-links { list-style: none; padding: 0; }
+.footer-links li { margin-bottom: 8px; }
+.footer-links a, footer a { text-decoration: none; }
+.footer-divider { border-color: #45546a; margin: 30px 0 15px; }
+.footer-bottom { text-align: center; }
+
+.section-title { border-bottom: 1px solid var(--border); margin-bottom: 20px; padding-bottom: 10px; }
+.order-item, .total-row { display: flex; justify-content: space-between; gap: 15px; }
+.order-item { margin-bottom: 15px; }
+.grand-total { font-size: 20px; font-weight: bold; }
+.payment-option { border: 1px solid var(--border); margin-bottom: 12px; padding: 15px; }
+.btn-primary, .btn-checkout { background: var(--blue); border-color: var(--blue); }
+
+@media (max-width: 768px) {
+    .site-nav .container { align-items: flex-start; flex-direction: column; padding: 12px 0; }
+    .nav-links { width: 100%; gap: 12px; flex-wrap: wrap; }
+}
+@media (max-width: 767px) { .hero-title { font-size: 32px; } }
